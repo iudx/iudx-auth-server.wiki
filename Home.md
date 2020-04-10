@@ -29,22 +29,21 @@ through HTTPS (using a valid client-side X.509 certificate).
 
 ### 4. APIs
 
+The Auth APIs expect the METHOD to be POST.  
 
-	The Auth APIs expect the METHOD to be POST.  
+Inputs/outputs if any, are expected to be in JSON.
 
-	Inputs/outputs if any, are expected to be in JSON.
+And returns:
 
-	And returns:
+1. **200** on success
+2. **400** on bad request
+3. **403** on unauthorized request
 
-		1. 200 on success
-		2. 400 on bad request
-		3. 403 on unauthorized request
+On exceptions:
 
-	On exceptions:
-
-		4. 402 on payment required (due to insufficient credits)
-		5. 429 on too many requests
-		6. 500 on internal error
+4. **402** on payment required (due to insufficient credits)
+5. **429** on too many requests
+6. **500** on internal error
 
 	Below are the list of Auth APIs.
 
