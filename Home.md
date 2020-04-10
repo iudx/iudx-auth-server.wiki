@@ -97,50 +97,51 @@ On exceptions:
 
 ### 5. Authentication
 
-	All APIs require a valid client-side certificate (X.509).
+All APIs require a valid client-side certificate (X.509).
 
-	Data providers and consumers must have a valid emailAddress field in the certificate.
+Data providers and consumers must have a valid emailAddress field in the certificate.
 
-	Where as, the resource server's certificate must have a valid hostname (FQDN) as the Common Name (CN).
-	Also, for a resource server, the hostname in the certificate must match with the IP from where the API is being called.
+Where as, the resource server's certificate must have a valid hostname (FQDN) as the Common Name (CN).
+Also, for a resource server, the hostname in the certificate must match with the IP from where the API is being called.
 
-	To get a certificate, please visit any of the following certificate authorities (CA):
+To get a certificate, please visit any of the following certificate authorities (CA):
 
-		1. IUDX certificate authority : https://ca.iudx.org.in
-		2. Any licensed CA in India   : http://cca.gov.in/licensed_ca.html
-		3. Any standard trusted CA    : List of trusted certificate authorities
+1. IUDX certificate authority : https://ca.iudx.org.in
+2. Any licensed CA in India   : http://cca.gov.in/licensed_ca.html
+3. Any standard trusted CA    : List of trusted certificate authorities
 
-	Please note that: as of now, certificates issued by CAs other than IUDX CA will be considered as:
+Please note that: as of now, certificates issued by CAs other than IUDX CA will be considered as:
 
-		class-1 for resource servers.
-		class-2 for consumers.
+* class-1 for resource servers.
+* class-2 for consumers.
 
-	If you wish to get a class-3 or above certificate, please use the IUDX CA or your organization's IUDX-subCA.
+If you wish to get a class-3 or above certificate, please use the IUDX CA or your organization's IUDX-subCA.
 
 ### 6. Certificate classes
 
-	There are 5 classes of certificates:
+There are 5 classes of certificates:
 
-		class-1: Can only be used by resource servers to validate/introspect their tokens.
-			 They can only be used to call the /auth/v1/token/introspect API.
+* **class-1**: Can only be used by resource servers to validate/introspect their tokens.
+They can only be used to call the /auth/v1/token/introspect API.
 
-		class-2: Can be used by a data consumer to request access to protected data.
-			 They can only be used to call the /auth/v1/token API.
+* **class-2**: Can be used by a data consumer to request access to protected data.
+They can only be used to call the /auth/v1/token API.
 
-		class-3: Can be used by a data consumer to request access to protected data.
-			 Can be used by a data provider to set access control policies and create/manage catalog entries.
+* **class-3**: Can be used by a data consumer to request access to protected data.
+Can be used by a data provider to set access control policies and create/manage catalog entries.
 
-		class-4: Can be used by a data consumer to request access to private data.
-		class-5: Can be used by a data consumer to request access to confidential data.
+* **class-4**: Can be used by a data consumer to request access to private data.
+* **class-5**: Can be used by a data consumer to request access to confidential data.
 
 ### 7. Source code and SDKs
 
-	The source code of the AAA server is available at		: https://github.com/iudx/iudx-auth-server
-	The python SDK (pyIUDX) to call the AAA APIs is available at	: https://github.com/iudx/pyIUDX
+The source code of the AAA server is available at		: https://github.com/iudx/iudx-auth-server
+
+The python SDK (pyIUDX) to call the AAA APIs is available at	: https://github.com/iudx/pyIUDX
 
 ### 8. For general queries, please contact us at
 
-	https://www.iudx.org.in/#contact-container
+https://www.iudx.org.in/#contact-container
 
 ### 9. For technical and security issues, please contact : Arun Babu
 
