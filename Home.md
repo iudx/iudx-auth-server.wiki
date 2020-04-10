@@ -138,8 +138,12 @@ On exceptions:
 	The source code of the AAA server is available at		: https://github.com/iudx/iudx-auth-server
 	The python SDK (pyIUDX) to call the AAA APIs is available at	: https://github.com/iudx/pyIUDX
 
-8. For general queries, please contact us at
+### 8. For general queries, please contact us at
 
 	https://www.iudx.org.in/#contact-container
 
-9. For technical and security issues, please contact : Arun Babu
+### 9. For technical and security issues, please contact : Arun Babu
+
+![[ Contact ]](https://github.com/iudx/iudx-auth-server/raw/master/auth.iudx.org.in/bugs.png)
+
+
